@@ -1,2 +1,2 @@
 Captured images demo
-[[images/demo.png]]
+[[images/demo.PNG]]
