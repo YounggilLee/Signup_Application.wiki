@@ -8,6 +8,9 @@ the user's information will be stored in database. When a registered user logins
 the user is redirected to the member's main page. this main page shows a greeting message,
 the member's profile, a link to logout and the list of all registered members.
 
+- The user password is stored by encoding with BCrypt.
+
+
 Files details,
 
 * ejd.sql -  data information 
