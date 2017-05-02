@@ -9,6 +9,7 @@ the user is redirected to the member's main page. this main page shows a greetin
 the member's profile, a link to logout and the list of all registered members.
 
 - The user password is stored by encoding with BCrypt.
+- Prepared statement 
 
 
 Files details,
