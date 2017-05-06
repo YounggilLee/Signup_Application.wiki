@@ -2,7 +2,7 @@ Welcome to the Signup_Application wiki!
 
 Application details,
 
-The application needs a home page to allow user to login to the member's main page, 
+The application allows users to login to the member's main page, 
 or to go to registration form. When a user registers the signup form successfully, 
 the user's information will be stored in database. When a registered user logins successfully,
 the user is redirected to the member's main page. this main page shows a greeting message,
